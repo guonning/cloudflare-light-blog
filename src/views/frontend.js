@@ -384,7 +384,7 @@ export function getFrontendHTML(settings, requestUrl) {
           var excerpt = post.has_password ? '🔒 该文章受到密码保护' : escHtml(post.excerpt || '');
           var pinBadge = isPinned ? '<img src="/icon/pin-post.png" style="position:absolute;top:12px;right:12px;width:28px;height:28px;z-index:1">' : '';
           return '<article class="post-card" style="position:relative' + (isPinned ? ';border:2px solid #ffd700;box-shadow:0 4px 16px rgba(255,215,0,0.3)' : '') + '">' +
-            '<div class="post-cover">' + cover + '</div>' +
+            
             pinBadge +
             '<div class="post-content">' +
               '<h2><a href="/post/' + post.id + '">' + escHtml(post.title) + '</a></h2>' +
